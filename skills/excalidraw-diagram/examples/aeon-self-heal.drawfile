@@ -1,0 +1,35 @@
+---
+slug: aeon-self-heal
+diagram_type: A5
+palette: growthEmerald
+canvas: 1400x675
+audience: engineering review
+font: virgil
+constraints:
+  max_elements: 20
+  max_title_chars: 32
+  max_distinct_fontsizes: 4
+  min_whitespace_margin: 80
+  required_focal: "skill-repair"
+---
+
+# Subject
+
+How Aeon self-heals when a skill starts failing — the five-skill loop that detects, audits, repairs, and learns.
+
+# What to show
+
+- Pipeline of five stages left to right: **heartbeat → skill-health → skill-evals → skill-repair → self-improve**
+- A "fail signal" loop back from `skill-evals` to `skill-repair`
+- All stages identical card size (P10 numbered flow strip pattern)
+- The `skill-repair` stage is the **focal point** — that's where the actual self-healing happens
+
+# Context
+
+`heartbeat` runs 3× daily and reads `memory/cron-state.json` to detect failed, stuck, or chronically broken skills. `skill-health` audits quality scores and flags API degradation. `skill-evals` runs assertion-based output quality tests. `skill-repair` is the reactive worker that auto-fires on `consecutive_failures >= 3` — it diagnoses the failure, patches the skill, opens a PR. `self-improve` runs every other day to evolve prompts/config based on rolling performance.
+
+The loop closes when `skill-evals` writes a fresh failure signal that wakes `skill-repair`.
+
+# Emphasis
+
+`skill-repair` is the focal stage — solid accent fill, larger than peers. The "fail signal" back-arrow is the second-most important element (accent stroke, thicker than other arrows).

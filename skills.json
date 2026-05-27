@@ -1,0 +1,29 @@
+{
+  "version": "1.0",
+  "generated": "2026-05-28T00:00:00Z",
+  "repo": "aeonbook/aeon-excalidraw-diagram",
+  "total": 1,
+  "categories": {
+    "content": "Research & Content",
+    "dev": "Dev & Code"
+  },
+  "skills": [
+    {
+      "slug": "excalidraw-diagram",
+      "name": "Excalidraw Diagram",
+      "description": "Generate a beautiful two-color .excalidraw v2 scene from a drawfile. Strict design system (black + one accent + neutrals), machine-validated. Renderable in any React app, exportable to SVG/PNG, no live canvas required.",
+      "category": "content",
+      "tags": ["content", "dev"],
+      "schedule": "workflow_dispatch",
+      "var": "",
+      "version": "0.1.0",
+      "files": 12,
+      "companion_scripts": [
+        "skills/excalidraw-diagram/scaffold-drawfile",
+        "skills/excalidraw-diagram/scripts/validate.mjs"
+      ],
+      "install": "./add-skill aeonbook/aeon-excalidraw-diagram --all",
+      "homepage": "https://github.com/aeonbook/aeon-excalidraw-diagram"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+name: Validate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  validate-exemplar:
+    name: Canonical exemplar passes validator
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Run canonical generate script
+        run: |
+          node skills/excalidraw-diagram/examples/aeon-self-heal.generate.mjs \
+            > /tmp/aeon-self-heal.regen.excalidraw
+
+      - name: Diff regenerated scene against committed scene
+        run: |
+          # The committed .excalidraw is the artifact; re-running the
+          # script must produce byte-identical output. If this diff is
+          # non-empty, either the helpers changed or the committed
+          # scene is stale.
+          diff -q \
+            skills/excalidraw-diagram/examples/aeon-self-heal.excalidraw \
+            /tmp/aeon-self-heal.regen.excalidraw \
+            || (echo "::error::Committed scene drifted from generate script output. Re-run the script and commit the new .excalidraw, or fix the helpers." && exit 1)
+
+      - name: Run validator against the exemplar
+        run: |
+          node skills/excalidraw-diagram/scripts/validate.mjs \
+            skills/excalidraw-diagram/examples/aeon-self-heal.excalidraw \
+            skills/excalidraw-diagram/examples/aeon-self-heal.drawfile
+
+      - name: Run grid-assertion smoke test
+        run: |
+          node -e "
+            import('./skills/excalidraw-diagram/references/render-helpers.mjs').then(m => {
+              try {
+                m.rect('bad', 137, 200, 240, 80, '#ffffff');
+                console.error('FAIL: grid assertion did not fire on x=137');
+                process.exit(1);
+              } catch (e) {
+                if (e.message.includes('non-grid-snapped')) {
+                  console.log('OK: grid assertion fires correctly');
+                  process.exit(0);
+                }
+                console.error('FAIL: wrong error: ' + e.message);
+                process.exit(1);
+              }
+            });
+          "

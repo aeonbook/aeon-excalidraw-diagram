@@ -1,0 +1,454 @@
+{
+  "type": "excalidraw",
+  "version": 2,
+  "source": "aeon/excalidraw-diagram examples/aeon-self-heal",
+  "elements": [
+    {
+      "id": "title_001",
+      "type": "text",
+      "x": 493.5,
+      "y": 80,
+      "width": 413,
+      "height": 40,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "text": "AEON SELF-HEALING LOOP",
+      "fontSize": 32,
+      "fontFamily": 1,
+      "textAlign": "center",
+      "verticalAlign": "top",
+      "lineHeight": 1.25,
+      "autoResize": true,
+      "containerId": null,
+      "groupIds": [],
+      "locked": false
+    },
+    {
+      "id": "step_1",
+      "type": "rectangle",
+      "x": 120,
+      "y": 240,
+      "width": 200,
+      "height": 80,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#d1fae5",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "groupIds": [],
+      "locked": false
+    },
+    {
+      "id": "step1_003",
+      "type": "text",
+      "x": 169,
+      "y": 252,
+      "width": 102,
+      "height": 22,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "text": "1. heartbeat",
+      "fontSize": 14,
+      "fontFamily": 1,
+      "textAlign": "center",
+      "verticalAlign": "top",
+      "lineHeight": 1.25,
+      "autoResize": true,
+      "containerId": "step_1",
+      "groupIds": [],
+      "locked": false
+    },
+    {
+      "id": "step_2",
+      "type": "rectangle",
+      "x": 360,
+      "y": 240,
+      "width": 200,
+      "height": 80,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#d1fae5",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "groupIds": [],
+      "locked": false
+    },
+    {
+      "id": "step2_005",
+      "type": "text",
+      "x": 397,
+      "y": 252,
+      "width": 126,
+      "height": 22,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "text": "2. skill-health",
+      "fontSize": 14,
+      "fontFamily": 1,
+      "textAlign": "center",
+      "verticalAlign": "top",
+      "lineHeight": 1.25,
+      "autoResize": true,
+      "containerId": "step_2",
+      "groupIds": [],
+      "locked": false
+    },
+    {
+      "id": "step_3",
+      "type": "rectangle",
+      "x": 600,
+      "y": 240,
+      "width": 200,
+      "height": 80,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#d1fae5",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "groupIds": [],
+      "locked": false
+    },
+    {
+      "id": "step3_007",
+      "type": "text",
+      "x": 641,
+      "y": 252,
+      "width": 118,
+      "height": 22,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "text": "3. skill-evals",
+      "fontSize": 14,
+      "fontFamily": 1,
+      "textAlign": "center",
+      "verticalAlign": "top",
+      "lineHeight": 1.25,
+      "autoResize": true,
+      "containerId": "step_3",
+      "groupIds": [],
+      "locked": false
+    },
+    {
+      "id": "step_4",
+      "type": "rectangle",
+      "x": 840,
+      "y": 240,
+      "width": 200,
+      "height": 80,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#10b981",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "groupIds": [],
+      "locked": false
+    },
+    {
+      "id": "step4_009",
+      "type": "text",
+      "x": 877,
+      "y": 252,
+      "width": 126,
+      "height": 22,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "text": "4. skill-repair",
+      "fontSize": 14,
+      "fontFamily": 1,
+      "textAlign": "center",
+      "verticalAlign": "top",
+      "lineHeight": 1.25,
+      "autoResize": true,
+      "containerId": "step_4",
+      "groupIds": [],
+      "locked": false
+    },
+    {
+      "id": "step_5",
+      "type": "rectangle",
+      "x": 1080,
+      "y": 240,
+      "width": 200,
+      "height": 80,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "#d1fae5",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "roundness": {
+        "type": 3
+      },
+      "groupIds": [],
+      "locked": false
+    },
+    {
+      "id": "step5_011",
+      "type": "text",
+      "x": 1117,
+      "y": 252,
+      "width": 126,
+      "height": 22,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 1,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "text": "5. self-improve",
+      "fontSize": 14,
+      "fontFamily": 1,
+      "textAlign": "center",
+      "verticalAlign": "top",
+      "lineHeight": 1.25,
+      "autoResize": true,
+      "containerId": "step_5",
+      "groupIds": [],
+      "locked": false
+    },
+    {
+      "id": "fwd1_012",
+      "type": "arrow",
+      "x": 0,
+      "y": 0,
+      "width": 100,
+      "height": 0,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          100,
+          0
+        ]
+      ],
+      "start": {
+        "id": "step_1"
+      },
+      "end": {
+        "id": "step_2"
+      },
+      "startArrowhead": null,
+      "endArrowhead": "triangle",
+      "groupIds": [],
+      "locked": false
+    },
+    {
+      "id": "fwd2_013",
+      "type": "arrow",
+      "x": 0,
+      "y": 0,
+      "width": 100,
+      "height": 0,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          100,
+          0
+        ]
+      ],
+      "start": {
+        "id": "step_2"
+      },
+      "end": {
+        "id": "step_3"
+      },
+      "startArrowhead": null,
+      "endArrowhead": "triangle",
+      "groupIds": [],
+      "locked": false
+    },
+    {
+      "id": "fwd3_014",
+      "type": "arrow",
+      "x": 0,
+      "y": 0,
+      "width": 100,
+      "height": 0,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          100,
+          0
+        ]
+      ],
+      "start": {
+        "id": "step_3"
+      },
+      "end": {
+        "id": "step_4"
+      },
+      "startArrowhead": null,
+      "endArrowhead": "triangle",
+      "groupIds": [],
+      "locked": false
+    },
+    {
+      "id": "fwd4_015",
+      "type": "arrow",
+      "x": 0,
+      "y": 0,
+      "width": 100,
+      "height": 0,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          100,
+          0
+        ]
+      ],
+      "start": {
+        "id": "step_4"
+      },
+      "end": {
+        "id": "step_5"
+      },
+      "startArrowhead": null,
+      "endArrowhead": "triangle",
+      "groupIds": [],
+      "locked": false
+    },
+    {
+      "id": "fail_signal_016",
+      "type": "arrow",
+      "x": 700,
+      "y": 320,
+      "width": 240,
+      "height": 80,
+      "angle": 0,
+      "strokeColor": "#10b981",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 3,
+      "strokeStyle": "solid",
+      "roughness": 1,
+      "opacity": 100,
+      "points": [
+        [
+          0,
+          0
+        ],
+        [
+          120,
+          80
+        ],
+        [
+          240,
+          0
+        ]
+      ],
+      "roundness": {
+        "type": 2
+      },
+      "startArrowhead": null,
+      "endArrowhead": "triangle",
+      "groupIds": [],
+      "locked": false
+    }
+  ],
+  "appState": {
+    "viewBackgroundColor": "#ffffff",
+    "gridSize": null
+  },
+  "files": {}
+}

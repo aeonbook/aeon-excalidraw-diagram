@@ -1,0 +1,97 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# scaffold-drawfile — drops a templated drawfiles/<slug>.drawfile into the
+# operator's repo root, with the structural sections pre-filled and the
+# frontmatter intentionally left blank for the operator to fill.
+#
+# Usage:
+#   ./skills/excalidraw-diagram/scaffold-drawfile <slug>
+#
+# Example:
+#   ./skills/excalidraw-diagram/scaffold-drawfile payment-arch
+#   # → creates drawfiles/payment-arch.drawfile
+
+usage() {
+  cat <<EOF
+Usage: $0 <slug>
+
+Creates drawfiles/<slug>.drawfile in the current repo with a templated
+skeleton. Edit the file, fill in frontmatter and body, then dispatch:
+
+  gh workflow run aeon.yml -f skill=excalidraw-diagram -f var=<slug>
+
+EOF
+  exit 2
+}
+
+[[ $# -eq 1 ]] || usage
+SLUG="$1"
+
+# Validate slug format
+if ! [[ "$SLUG" =~ ^[a-z0-9][a-z0-9-]*$ ]]; then
+  echo "error: slug must be lowercase alphanumeric + hyphens (got: $SLUG)" >&2
+  exit 2
+fi
+
+DRAWFILES_DIR="drawfiles"
+OUT="$DRAWFILES_DIR/$SLUG.drawfile"
+
+mkdir -p "$DRAWFILES_DIR"
+
+if [[ -e "$OUT" ]]; then
+  echo "error: $OUT already exists. Edit it or remove first." >&2
+  exit 1
+fi
+
+cat > "$OUT" <<EOF
+---
+slug: $SLUG
+# diagram_type: A1            # see skills/excalidraw-diagram/references/catalog.md
+# palette: modernTeal         # one of: modernTeal, techSky, creativeViolet, growthEmerald, energeticAmber, elegantRose
+# canvas: 1400x1000           # WxH in pixels (default depends on diagram_type)
+# audience: engineering review
+# font: virgil                # virgil (default) | helvetica
+# style_ref: articles/<prior>.md
+constraints:
+  max_elements: 30             # hard fail if exceeded
+  max_title_chars: 40          # hard fail
+  max_distinct_fontsizes: 5    # hard fail
+  min_whitespace_margin: 80    # px on every side of canvas
+  # required_focal: "Service A"   # label substring of the focal element
+  # forbidden_patterns: [P8]      # pattern slugs to exclude
+sources:
+  # - memory/topics/<topic>.md
+  # - design/<doc>.md
+---
+
+# Subject
+
+<One-sentence summary of what this diagram is about.>
+
+# What to show
+
+- <Structural element 1: container, lane, step, …>
+- <Structural element 2>
+- <Structural element 3>
+
+# Context
+
+<2-3 paragraphs of substance the agent needs to understand the system
+ before drawing it. Domain knowledge that isn't visible in the structure.>
+
+# Emphasis
+
+<The focal point. What should the eye land on first? Why?>
+
+# Notes
+
+<Optional. Known unknowns, things to omit, future-state vs current-state.>
+EOF
+
+echo "wrote $OUT"
+echo ""
+echo "Next steps:"
+echo "  1. Edit $OUT — fill in frontmatter (uncomment diagram_type, palette) and the body sections"
+echo "  2. Dispatch:"
+echo "       gh workflow run aeon.yml -f skill=excalidraw-diagram -f var=$SLUG"
